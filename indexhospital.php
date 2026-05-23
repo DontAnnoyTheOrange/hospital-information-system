@@ -22,9 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $error = 'Invalid credentials for selected role';
             Auth::logout();
         }
-    } else {
-        $error = 'Invalid email or password';
-    }
+    } else {  
 }
 ?>
 <!DOCTYPE html>
